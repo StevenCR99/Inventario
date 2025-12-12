@@ -1,0 +1,23 @@
+﻿@model test.Models.Producto
+
+@{
+    ViewData["Title"] = "Editar Producto";
+}
+
+<h2>Editar Producto</h2>
+
+<form method="post" asp-action="Edit">
+    <input type="hidden" asp-for="Id" />
+
+    <label>Producto</label>
+    <input asp-for="Producto1" class="form-control" />
+
+    <label class="mt-2">Stock</label>
+    <input asp-for="Stock" class="form-control" />
+
+    <label class="mt-2">Precio</label>
+    <input asp-for="Precio" class="form-control" />
+
+    <button type="submit" class="btn btn-success mt-3">Guardar Cambios</button>
+    <a asp-action="Delete" asp-route-id="@Model.Id" class="btn btn-danger mt-3">Eliminar Producto</a>
+</form>
